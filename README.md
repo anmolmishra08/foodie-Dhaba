@@ -119,10 +119,3 @@ This project is licensed under the **MIT License**.
 
 ---
 
-If you want:
-- 🔥 **More professional (resume-ready)** version  
-- 😎 **Simple beginner version**  
-- 🎨 **README with badges & screenshots**
-
-Just tell me 👌
-```
