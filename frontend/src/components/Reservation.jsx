@@ -17,8 +17,9 @@ const Reservation = () => {
   const handleReservation = async (e) => {
     e.preventDefault();
     try {
+      const API_URL = import.meta.env.VITE_API_URL;
       const { data } = await axios.post(
-       "http://localhost:4000/api/v1/reservation/send",
+         `${API_URL}/api/v1/reservation/send`,
         { firstName, lastName, email, phone, date, time },
         {
           headers: {
