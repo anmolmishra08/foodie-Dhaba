@@ -1,10 +1,4 @@
-Nice 🔥
-Here’s a **clean, professional README.md** for your project.
-You can **directly copy–paste** this into your GitHub repo 👇
 
----
-
-```markdown
 # 🍽️ Foodie Dhaba – Restaurant Reservation System
 
 Foodie Dhaba is a **full-stack MERN restaurant reservation application** where users can explore the restaurant and book tables online.  
